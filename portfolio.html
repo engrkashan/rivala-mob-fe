@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kashan — Flutter Developer Portfolio</title>
+  <style>
+    :root { --ink:#17212b; --muted:#60717d; --teal:#087f8c; --pale:#eaf5f5; --line:#dce6e8; --paper:#fff; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:#edf2f4; color:var(--ink); font:14px/1.55 Inter, "Segoe UI", Arial, sans-serif; }
+    .toolbar { max-width:900px; margin:22px auto 12px; text-align:right; }
+    .toolbar button { border:0; border-radius:8px; padding:11px 16px; background:var(--teal); color:white; font-weight:700; cursor:pointer; }
+    .page { width:210mm; min-height:297mm; margin:0 auto 24px; padding:18mm 19mm; background:var(--paper); box-shadow:0 10px 38px #20304018; position:relative; }
+    .eyebrow { color:var(--teal); text-transform:uppercase; letter-spacing:.16em; font-weight:800; font-size:10px; }
+    h1 { margin:10px 0 2px; font-size:36px; letter-spacing:-.04em; line-height:1.08; }
+    h2 { margin:0 0 14px; color:var(--teal); font-size:19px; letter-spacing:-.02em; }
+    h3 { margin:0 0 6px; font-size:14px; }
+    p { margin:7px 0; }
+    .intro { max-width:650px; color:#344551; font-size:15px; }
+    .top { display:flex; justify-content:space-between; gap:20px; align-items:flex-start; border-bottom:1px solid var(--line); padding-bottom:20px; }
+    .contact { text-align:right; color:var(--muted); font-size:11px; line-height:1.9; white-space:nowrap; }
+    a { color:var(--teal); text-decoration:none; }
+    .chips { display:flex; flex-wrap:wrap; gap:7px; margin:13px 0 18px; }
+    .chip { background:var(--pale); color:#145a61; border-radius:99px; padding:5px 10px; font-size:10px; font-weight:700; }
+    .section { margin-top:22px; }
+    .section-title { display:flex; align-items:center; gap:10px; margin-bottom:11px; }
+    .section-title:after { content:""; height:1px; background:var(--line); flex:1; }
+    .section-title h2 { margin:0; font-size:15px; color:var(--ink); text-transform:uppercase; letter-spacing:.09em; }
+    .project { padding:16px 17px; border:1px solid var(--line); border-radius:12px; background:linear-gradient(135deg,#fff,#f8fbfb); }
+    .project-head { display:flex; justify-content:space-between; gap:14px; align-items:baseline; }
+    .project-head h3 { font-size:17px; }
+    .tag { color:var(--muted); font-size:10px; white-space:nowrap; }
+    .grid { display:grid; grid-template-columns:1fr 1fr; gap:13px; }
+    .card { border:1px solid var(--line); border-radius:10px; padding:13px; }
+    ul { margin:7px 0 0; padding-left:18px; color:#344551; }
+    li { margin:4px 0; }
+    .small { color:var(--muted); font-size:11px; }
+    .callout { padding:13px 15px; border-left:3px solid var(--teal); background:var(--pale); border-radius:0 8px 8px 0; color:#25464b; }
+    .footer { position:absolute; bottom:11mm; left:19mm; right:19mm; border-top:1px solid var(--line); padding-top:8px; display:flex; justify-content:space-between; color:var(--muted); font-size:9px; }
+    .page-number { color:var(--teal); font-weight:700; }
+    .services { display:grid; grid-template-columns:1fr 1fr; gap:9px 16px; }
+    .service { display:flex; gap:9px; align-items:flex-start; }
+    .dot { width:7px; height:7px; margin-top:7px; flex:none; border-radius:50%; background:var(--teal); }
+    .note { margin-top:12px; padding-top:10px; border-top:1px dashed var(--line); color:var(--muted); font-size:10px; }
+    @media print {
+      @page { size:A4; margin:0; }
+      body { background:#fff; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+      .toolbar { display:none; }
+      .page { margin:0; width:210mm; height:297mm; min-height:297mm; box-shadow:none; break-after:page; overflow:hidden; }
+      .page:last-of-type { break-after:auto; }
+    }
+    @media screen and (max-width:760px) { .page { width:100%; min-height:100vh; padding:28px; } .top { display:block; } .contact { text-align:left; margin-top:12px; } .footer { position:static; margin-top:32px; } .project-head { display:block; } .grid { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <div class="toolbar"><button onclick="window.print()">Save / Print as PDF</button></div>
+  <main>
+    <section class="page">
+      <header class="top">
+        <div>
+          <div class="eyebrow">Mobile engineering · Portfolio</div>
+          <h1>Kashan</h1>
+          <h2>Senior Flutter Developer</h2>
+          <p class="intro">I build thoughtful Flutter experiences with maintainable app structure, polished user flows, and reliable API-connected features. I can help take a mobile product from a clear scope to a carefully implemented release.</p>
+        </div>
+        <div class="contact">
+          <a href="https://github.com/engrkashan">github.com/engrkashan</a><br>
+          <a href="https://github.com/engrkashan/rivala-mob-fe">Featured Flutter project ↗</a><br>
+          Available for client projects
+        </div>
+      </header>
+
+      <div class="chips">
+        <span class="chip">Flutter</span><span class="chip">Dart</span><span class="chip">REST API integration</span><span class="chip">Provider</span><span class="chip">GetX</span><span class="chip">Cross-platform mobile</span>
+      </div>
+
+      <section class="section">
+        <div class="section-title"><h2>What I bring</h2></div>
+        <div class="grid">
+          <article class="card"><h3>Product-minded delivery</h3><p class="small">I focus on the complete user journey—not just isolated screens—and work from agreed requirements toward a usable, cohesive app experience.</p></article>
+          <article class="card"><h3>Maintainable Flutter work</h3><p class="small">A clear separation of UI, state, models, and data access makes features easier to test, evolve, and hand over.</p></article>
+          <article class="card"><h3>Connected app experiences</h3><p class="small">I work across client-side flows and API-backed functionality, including loading, empty, and error states.</p></article>
+          <article class="card"><h3>Practical collaboration</h3><p class="small">I value transparent progress, sensible milestones, early clarification, and a clean handoff.</p></article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-title"><h2>Featured project</h2></div>
+        <article class="project">
+          <div class="project-head"><h3>Rivala — Flutter mobile app</h3><span class="tag">Dart · Flutter · Public repository</span></div>
+          <p class="small">A Flutter application codebase with a multi-screen mobile experience and an API-connected messaging feature. The repository includes dedicated chat data/repository and provider layers.</p>
+          <ul>
+            <li>Implemented chat operations including conversation retrieval, message history, sending, editing, deletion, reactions, and read status.</li>
+            <li>Organized messaging functionality into repository and state-management layers, with Provider used to update the UI.</li>
+            <li>Built conversation-list behavior with search, unread counts, loading feedback, and time labels.</li>
+            <li>Configured a broad mobile dependency footprint spanning authentication packages, media/file selection, location, charts, and payments.</li>
+          </ul>
+          <p class="small" style="margin-top:11px"><strong>Explore the code:</strong> <a href="https://github.com/engrkashan/rivala-mob-fe">github.com/engrkashan/rivala-mob-fe</a></p>
+        </article>
+      </section>
+
+      <section class="section">
+        <div class="section-title"><h2>How I can help</h2></div>
+        <div class="services">
+          <div class="service"><span class="dot"></span><div><strong>Flutter app development</strong><div class="small">New features and end-to-end mobile flows</div></div></div>
+          <div class="service"><span class="dot"></span><div><strong>API-connected experiences</strong><div class="small">Data loading, actions, and UI state</div></div></div>
+          <div class="service"><span class="dot"></span><div><strong>Existing app improvements</strong><div class="small">UI refinement, fixes, and feature iteration</div></div></div>
+          <div class="service"><span class="dot"></span><div><strong>Delivery & handoff</strong><div class="small">Readable code and clear implementation notes</div></div></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="callout"><strong>Have a mobile product in mind?</strong> Share your goals, target platforms, and current stage. I’ll help clarify the scope and propose a practical next step. <a href="https://github.com/engrkashan">Contact me through GitHub ↗</a></div>
+        <p class="note">Project details above are based on the public repository. No client names, years of experience, user counts, release claims, or performance results have been added where they were not publicly verified.</p>
+      </section>
+      <footer class="footer"><span>Kashan · Flutter Developer Portfolio</span><span class="page-number">01 / 02</span></footer>
+    </section>
+
+    <section class="page">
+      <div class="eyebrow">Technical profile</div>
+      <h1 style="font-size:30px">From app structure<br>to user-facing features.</h1>
+      <p class="intro" style="font-size:13px;max-width:620px">My public Flutter work demonstrates hands-on experience building application flows and structuring API-backed features. I bring that practical foundation to each engagement, adapting architecture and tools to the product rather than forcing a one-size-fits-all setup.</p>
+
+      <section class="section">
+        <div class="section-title"><h2>Technical toolkit</h2></div>
+        <div class="grid">
+          <article class="card"><h3>Flutter development</h3><p class="small">Dart, Flutter UI, reusable widgets, navigation and responsive mobile layouts.</p></article>
+          <article class="card"><h3>State & app structure</h3><p class="small">Provider and GetX appear in the project; the messaging code separates repository, provider, model, and screen responsibilities.</p></article>
+          <article class="card"><h3>Networking & data</h3><p class="small">HTTP/API client patterns, JSON-backed models, and asynchronous feature flows.</p></article>
+          <article class="card"><h3>Mobile integrations</h3><p class="small">Project dependencies include Firebase Core, Google/Apple sign-in, Stripe, media selection, video, location, and local preferences packages.</p></article>
+        </div>
+        <p class="note">Package availability in a repository indicates configured dependencies, not necessarily a shipped or production-verified integration. Specific requirements can be confirmed during project scoping.</p>
+      </section>
+
+      <section class="section">
+        <div class="section-title"><h2>Selected implementation detail</h2></div>
+        <div class="project">
+          <h3>Messaging feature structure</h3>
+          <p class="small">In Rivala, chat requests are handled by a repository that calls the app API client and maps responses into message and chat models. A Provider layer manages conversation state and exposes operations to the UI.</p>
+          <ul>
+            <li>Conversation list and message-history loading</li>
+            <li>Send, edit, delete, react, clear, and mark-as-read actions</li>
+            <li>Unread-message counts and client-side conversation search</li>
+            <li>Loading/error handling around asynchronous requests</li>
+          </ul>
+          <p class="small" style="margin-top:10px">Code references: <a href="https://github.com/engrkashan/rivala-mob-fe/blob/main/lib/controllers/repos/chat_repo.dart">chat repository</a> · <a href="https://github.com/engrkashan/rivala-mob-fe/blob/main/lib/controllers/providers/chat_provider.dart">chat provider</a></p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-title"><h2>Engagement approach</h2></div>
+        <div class="grid">
+          <article class="card"><h3>01 · Understand</h3><p class="small">Align on users, success criteria, platforms, existing systems, and constraints.</p></article>
+          <article class="card"><h3>02 · Plan</h3><p class="small">Break the work into deliverables, identify dependencies, and agree on a review rhythm.</p></article>
+          <article class="card"><h3>03 · Build</h3><p class="small">Implement in reviewable increments and keep progress and trade-offs visible.</p></article>
+          <article class="card"><h3>04 · Handoff</h3><p class="small">Validate the agreed scope and provide the code and notes needed for the next step.</p></article>
+        </div>
+      </section>
+
+      <section class="section" style="margin-top:30px">
+        <div class="callout"><strong>Let’s discuss your app.</strong><br>GitHub: <a href="https://github.com/engrkashan">github.com/engrkashan</a><br>Featured work: <a href="https://github.com/engrkashan/rivala-mob-fe">Rivala Flutter repository</a></div>
+      </section>
+      <footer class="footer"><span>Prepared from publicly available GitHub project information</span><span class="page-number">02 / 02</span></footer>
+    </section>
+  </main>
+</body>
+</html>
